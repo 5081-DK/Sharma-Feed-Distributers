@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sharma Feed Distributor</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+/* Header */
+header {
+  background: #2e7d32;
+  color: white;
+  padding: 15px 20px;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header p {
+  margin: 5px 0 0;
+  font-size: 14px;
+}
+
+/* Navigation */
+nav {
+  background: #1b5e20;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+nav ul li {
+  position: relative;
+}
+
+nav ul li a {
+  display: block;
+  padding: 12px 18px;
+  color: white;
+  text-decoration: none;
+}
+
+nav ul li a:hover {
+  background: #388e3c;
+}
+
+/* Dropdown */
+nav ul li ul {
+  display: none;
+  position: absolute;
+  background: white;
+  min-width: 220px;
+  z-index: 1000;
+}
+
+nav ul li ul li a {
+  color: black;
+  padding: 10px;
+}
+
+nav ul li:hover ul {
+  display: block;
+}
+
+/* Main */
+.container {
+  padding: 20px;
+}
+
+.section {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+}
+
+/* Products */
+.products ul {
+  padding-left: 20px;
+}
+
+/* Contact form */
+form input, form textarea, form select {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+form button {
+  background: #2e7d32;
+  color: white;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+form button:hover {
+  background: #1b5e20;
+}
+
+/* Footer */
+footer {
+  background: #1b5e20;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Sharma Feed Distributor</h1>
+  <p>Kasoti, Duhuria, Kendrapara</p>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="#">Home</a></li>
+
+    <li>
+      <a href="#">Products ▼</a>
+      <ul>
+        <li><a href="#">Mahadev Feed Mix (1450)</a></li>
+        <li><a href="#">DS Cow Feed -400(Kunda)</a></li>
+        <li><a href="#">DS Premium Feed-1150 (Chokar)</a></li>
+        <li><a href="#">DS Premium SPL Feed 1565(Dana)</a></li>
+      </ul>
+    </li>
+
+    <li><a href="#about">About Us</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<div class="container">
+
+  <div class="section" id="about">
+    <h2>About Us</h2>
+    <p>
+      Sharma Feed Distributor is a trusted supplier of quality cattle and animal feed
+      serving Kendrapara and nearby regions. We provide reliable products at competitive prices.
+    </p>
+  </div>
+
+  <div class="section products">
+    <h2>Our Products</h2>
+    <ul>
+      <li>Mahadev Feed Mix</li>
+      <li>DS Cow Feed (Kunda)</li>
+      <li>DS Premium Feed (Chokar)</li>
+      <li>DS Premium SPL Feed (Dana)</li>
+    </ul>
+  </div>
+
+  <div class="section" id="contact">
+    <h2>Contact & Inquiry</h2>
+
+    <p><strong>📞 Phone:</strong> 9938127880</p>
+    <p><strong>✉ Email:</strong> dipaksharma9928@gmail.com</p>
+
+    <form>
+      <label>Your Name</label>
+      <input type="text" placeholder="Enter your name">
+
+      <label>Product Interested</label>
+      <select>
+        <option>Mahadev Feed Mix</option>
+        <option>DS Cow Feed (Kunda)</option>
+        <option>DS Premium Feed (Chokar)</option>
+        <option>DS Premium SPL Feed (Dana)</option>
+      </select>
+
+      <label>Message</label>
+      <textarea rows="4" placeholder="Enter your requirement"></textarea>
+
+      <button type="submit">Send Inquiry</button>
+    </form>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Sharma Feed Distributor | All Rights Reserved
+</footer>
+
+</body>
+</html>
